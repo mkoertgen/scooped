@@ -1,10 +1,10 @@
 {
-    "version": "3.2.6",
+    "version": "3.2.7",
     "description": "Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.",
     "homepage": "https://github.com/grafana/mimir",
     "license": "AGPL-3.0",
-    "url": "https://github.com/grafana/mimir/releases/download/mimir-3.2.6/mimirtool-windows-amd64.exe",
-    "hash": "5ee109a12a02a0595dcb148a3f0e951cdbfc3462bce19b532187135200efa24a",
+    "url": "https://github.com/grafana/mimir/releases/download/mimir-3.2.7/mimirtool-windows-amd64.exe",
+    "hash": "4674ae620d9222860b9aac5f84176ef22011304960e57977575abbd061038d81",
     "bin": [
         [
             "mimirtool-windows-amd64.exe",
