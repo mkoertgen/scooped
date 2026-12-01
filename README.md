@@ -28,6 +28,18 @@ Guide](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.
 and [App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests)
 wiki page.
 
+## tuilook (Outlook TUI)
+
+Install the Windows x64 release with `scoop install mko/tuilook`, then run
+`otlk --demo` to try it without an account or `otlk login` for a personal
+Microsoft account. Microsoft 365 work accounts require an appropriate Entra app
+registration and may need IT/admin approval; see the
+[upstream sign-in guide](https://github.com/christianhelle/tuilook#sign-in).
+
+The manifest sets `TUILOOK_NO_UPDATE_CHECK=1` to disable automatic self-updates.
+Use `scoop update tuilook`, not `otlk update`, to keep Scoop's version and hash
+tracking consistent.
+
 ## Automatic Manifest Updates
 
 `checkver` detects upstream versions. `autoupdate` supplies URL and path templates;

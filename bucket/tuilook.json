@@ -1,0 +1,33 @@
+{
+    "version": "0.1.8",
+    "description": "A terminal mail and calendar client for Outlook.com and Microsoft 365.",
+    "homepage": "https://github.com/christianhelle/tuilook",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/christianhelle/tuilook/releases/download/v0.1.8/otlk-v0.1.8-x86_64-pc-windows-msvc.zip",
+            "hash": "50042820264fc1607ac89c1e4f53a7f7949335854b88889191d4072f8e2117f4",
+            "extract_dir": "otlk-v0.1.8-x86_64-pc-windows-msvc"
+        }
+    },
+    "bin": "otlk.exe",
+    "env_set": {
+        "TUILOOK_NO_UPDATE_CHECK": "1"
+    },
+    "notes": [
+        "Run 'otlk --demo' to try without signing in, or 'otlk login' for a personal Microsoft account.",
+        "Microsoft 365 accounts require an appropriate Entra app registration; see the upstream README.",
+        "Automatic self-updates are disabled. Update with 'scoop update tuilook' instead of 'otlk update'."
+    ],
+    "checkver": {
+        "github": "https://github.com/christianhelle/tuilook"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/christianhelle/tuilook/releases/download/v$version/otlk-v$version-x86_64-pc-windows-msvc.zip",
+                "extract_dir": "otlk-v$version-x86_64-pc-windows-msvc"
+            }
+        }
+    }
+}
