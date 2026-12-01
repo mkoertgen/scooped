@@ -1,0 +1,38 @@
+{
+    "version": "0.8.10",
+    "description": "A Rust-based desktop office suite for documents, spreadsheets and presentations.",
+    "homepage": "https://github.com/ibisjp/ibis-office",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.10/ibisOffice-0.8.10-Windows.zip",
+            "hash": "c6e248cfb82dd5942026a01e9abbcd82441d90b6d835d84de4f87329f63dab4b"
+        }
+    },
+    "extract_dir": "ibisOffice",
+    "bin": "ibisOffice.exe",
+    "shortcuts": [
+        [
+            "ibisOffice.exe",
+            "ibisOffice"
+        ]
+    ],
+    "notes": [
+        "Free desktop use is available under AGPL-3.0-only; no Microsoft Office subscription is required.",
+        "Use 'scoop update ibis-office' instead of accepting in-app updates to preserve Scoop's installation layout.",
+        "Test document compatibility on copies before replacing an established office suite."
+    ],
+    "checkver": {
+        "github": "https://github.com/ibisjp/ibis-office"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ibisjp/ibis-office/releases/download/v$version/ibisOffice-$version-Windows.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}

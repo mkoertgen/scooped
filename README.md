@@ -40,6 +40,16 @@ The manifest sets `TUILOOK_NO_UPDATE_CHECK=1` to disable automatic self-updates.
 Use `scoop update tuilook`, not `otlk update`, to keep Scoop's version and hash
 tracking consistent.
 
+## ibisOffice (desktop office suite)
+
+Install the Windows x64 release with `scoop install mko/ibis-office`, then launch
+`ibisOffice` or its Start menu shortcut. Desktop use is free under AGPL-3.0-only;
+no Microsoft Office subscription is required. See the
+[upstream licensing terms](https://github.com/ibisjp/ibis-office#license).
+
+Use `scoop update ibis-office` instead of accepting in-app updates. Test important
+documents on copies before replacing an established office suite.
+
 ## Automatic Manifest Updates
 
 `checkver` detects upstream versions. `autoupdate` supplies URL and path templates;
