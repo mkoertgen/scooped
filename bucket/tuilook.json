@@ -1,13 +1,13 @@
 {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "description": "A terminal mail and calendar client for Outlook.com and Microsoft 365.",
     "homepage": "https://github.com/christianhelle/tuilook",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/christianhelle/tuilook/releases/download/v0.1.8/otlk-v0.1.8-x86_64-pc-windows-msvc.zip",
-            "hash": "50042820264fc1607ac89c1e4f53a7f7949335854b88889191d4072f8e2117f4",
-            "extract_dir": "otlk-v0.1.8-x86_64-pc-windows-msvc"
+            "url": "https://github.com/christianhelle/tuilook/releases/download/v0.1.9/otlk-v0.1.9-x86_64-pc-windows-msvc.zip",
+            "hash": "3ff2cbbb5003470b04da5ce5689f9972b670360e346b213984bbb99de7867fc6",
+            "extract_dir": "otlk-v0.1.9-x86_64-pc-windows-msvc"
         }
     },
     "bin": "otlk.exe",
