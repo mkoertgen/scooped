@@ -1,12 +1,12 @@
 {
-    "version": "0.8.10",
+    "version": "0.8.11",
     "description": "A Rust-based desktop office suite for documents, spreadsheets and presentations.",
     "homepage": "https://github.com/ibisjp/ibis-office",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.10/ibisOffice-0.8.10-Windows.zip",
-            "hash": "c6e248cfb82dd5942026a01e9abbcd82441d90b6d835d84de4f87329f63dab4b"
+            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.11/ibisOffice-0.8.11-Windows.zip",
+            "hash": "4827b79b2c9257469dfede9f5d5ac5c32abd29c2f4c3850ebbcc928366ac742e"
         }
     },
     "extract_dir": "ibisOffice",
