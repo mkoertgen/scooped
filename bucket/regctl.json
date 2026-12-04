@@ -1,10 +1,10 @@
 {
-    "version": "0.11.7",
+    "version": "0.12.0",
     "description": "Client interface for the registry API. This includes regctl for a command line interface to manage registries.",
     "homepage": "https://github.com/regclient/regclient",
     "license": "Apache License 2.0",
-    "url": "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-windows-amd64.exe",
-    "hash": "70f195ff4923082340738c796880864f66a296e6c5d3296bf743310653ad761f",
+    "url": "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-windows-amd64.exe",
+    "hash": "ce7eade7d92ffe64ebf1d33fc209fd7c097f2bf9da392b48d68b2c8487166bea",
     "bin": [
         [
             "regctl-windows-amd64.exe",
