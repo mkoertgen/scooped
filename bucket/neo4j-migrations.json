@@ -1,13 +1,13 @@
 {
-    "version": "4.3.1",
+    "version": "4.4.0",
     "description": "Neo4j-Migrations",
     "homepage": "https://github.com/michael-simons/neo4j-migrations",
     "license": "Apache-2.0",
-    "url": "https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-windows-x86_64.zip",
-    "hash": "79ee2f3e3d6222b9603414a03cca2c7bc993590b345019a5afa208df1b73a018",
+    "url": "https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-windows-x86_64.zip",
+    "hash": "0e3c66c0ca015440477971d7a9017d7274be727bc5a75de2ee155a6f3c5c455e",
     "bin": [
         [
-            "neo4j-migrations-4.3.1-windows-x86_64/bin/neo4j-migrations.exe",
+            "neo4j-migrations-4.4.0-windows-x86_64/bin/neo4j-migrations.exe",
             "neo4j-migrations"
         ]
     ],
