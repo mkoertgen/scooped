@@ -1,10 +1,10 @@
 {
-    "version": "0.21",
+    "version": "0.22",
     "description": "Azure Container Registry CLI",
     "homepage": "https://github.com/Azure/acr-cli",
     "license": "MIT License",
-    "url": "https://github.com/Azure/acr-cli/releases/download/v0.21/acr-cli_0.21_Windows_x86_64.zip",
-    "hash": "6466abb4423a96d28fda3fd94d88ac8d234bf46682f11794fbf825318c96a400",
+    "url": "https://github.com/Azure/acr-cli/releases/download/v0.22/acr-cli_0.22_Windows_x86_64.zip",
+    "hash": "23346fe4f14edc8e7c74237063898a645db29dca3152f33f4fd10d5e1aa7ff62",
     "bin": [
         [
             "acr-cli.exe",
