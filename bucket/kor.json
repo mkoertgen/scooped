@@ -1,10 +1,10 @@
 {
-    "version": "0.7.1",
+    "version": "0.7.2",
     "description": "Kor - Kubernetes Orphaned Resources Finder",
     "homepage": "https://github.com/yonahd/kor",
     "license": "MIT License",
-    "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Windows_x86_64.zip",
-    "hash": "2c9e6f69004931fb273266f3221e9397fc4357af9a49bc2de31517f332f7d9e5",
+    "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Windows_x86_64.zip",
+    "hash": "f647b96acb920e55a29b9fd7a9d7b68c17ead578564af59b5eb1948b489d24c7",
     "bin": "kor.exe",
     "checkver": {
         "url": "https://api.github.com/repos/yonahd/kor/releases",
