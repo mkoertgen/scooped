@@ -1,12 +1,12 @@
 {
-    "version": "13.10.0",
+    "version": "13.10.1",
     "description": "CycloneDX generator for software bills of materials from source code, binaries, and containers.",
     "homepage": "https://github.com/cdxgen/cdxgen",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cdxgen/cdxgen/releases/download/v13.10.0/cdxgen-windows-amd64.exe",
-            "hash": "004b1056a20a17ff1dacd94f755b895bcd8ffdc034f1ec72500c213b5fc20afd"
+            "url": "https://github.com/cdxgen/cdxgen/releases/download/v13.10.1/cdxgen-windows-amd64.exe",
+            "hash": "55d3f3cd433b5aaaddcc80db8fca5f90dde123daf470adc87c999b7c2f33f7f1"
         }
     },
     "bin": [
